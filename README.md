@@ -9,7 +9,7 @@ Personal software engineer portfolio built with Next.js 15 (App Router) and Type
 - Centered hero with a single primary call to action
 - Filterable "Tech Stack" grid (All / Frontend / Backend / Mobile / Databases / Tools / AI)
 - Two-column About section with role summary and compact highlight cards
-- Project case studies (Base90, Glico AI, Partiu Australia) with custom marketing artwork
+- Project case studies (Mapa de Cria, Base90, Cria Stores, Glico AI, Partiu Australia) with artwork, real screenshots and live links
 - Light/dark theme toggle, persisted in `localStorage`
 - CSS-driven starfield background (twinkling stars + rare shooting stars) in dark mode, respecting `prefers-reduced-motion`
 - Scroll-anchored navigation with smooth-scroll CTAs
@@ -60,7 +60,7 @@ data/
 lib/
   utils.ts            # cn() class-merging helper
 public/
-  projects/            # project card artwork (Base90, Glico AI, Partiu Australia)
+  projects/            # project card artwork (Mapa de Cria, Base90, Cria Stores, Glico AI, Partiu Australia)
 ```
 
 ## Editing content

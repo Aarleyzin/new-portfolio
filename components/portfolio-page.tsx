@@ -183,6 +183,16 @@ export function PortfolioPage() {
                   <div className="tech-list" aria-label={`${product.name} technology stack`}>
                     {product.tech.map((tech) => <span key={tech}>{tech}</span>)}
                   </div>
+                  {'links' in product ? (
+                    <div className="project-links">
+                      {product.links.map((link) => (
+                        <a href={link.href} key={link.href} target="_blank" rel="noreferrer">
+                          {link.label}
+                          <ArrowUpRight size={16} />
+                        </a>
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
                 <div className={`project-image-frame project-image-${product.imageClass}`}>
                   <Image

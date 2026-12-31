@@ -430,6 +430,31 @@ a {
   font-weight: 550;
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.project-links a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.project-links a:hover {
+  border-color: var(--accent-strong);
+  background: var(--surface);
+}
+
 .project-image-frame {
   position: relative;
   min-width: 0;
@@ -441,6 +466,14 @@ a {
 
 .project-image-frame img {
   padding: 0.6rem;
+}
+
+.project-image-mapa {
+  background: #14151a;
+}
+
+.project-image-stores {
+  background: #1b0f28;
 }
 
 .project-image-base90 {
