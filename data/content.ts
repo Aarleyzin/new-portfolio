@@ -6,6 +6,7 @@ export const profile = {
   email: 'aarleyzin@gmail.com',
   github: 'https://github.com/Aarleyzin',
   linkedin: 'https://www.linkedin.com/in/aarleyzin/',
+  resume: '/arlindo-orsini-resume.pdf',
 };
 
 export const content = {

@@ -92,7 +92,7 @@ export function PortfolioPage() {
               {darkMode ? <Sun size={16} strokeWidth={1.8} /> : <Moon size={16} strokeWidth={1.8} />}
             </button>
             <Button className="ml-1 hidden sm:inline-flex" variant="secondary" size="sm" asChild>
-              <a href="#contact">{content.resume}</a>
+              <a href={profile.resume} target="_blank" rel="noreferrer">{content.resume}</a>
             </Button>
             <button
               className="social-nav-link lg:hidden"
@@ -125,6 +125,7 @@ export function PortfolioPage() {
               <div className="mt-2 flex gap-3 border-t border-line pt-4">
                 <a href={profile.github} target="_blank" rel="noreferrer">GitHub</a>
                 <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href={profile.resume} target="_blank" rel="noreferrer">{content.resume}</a>
               </div>
             </motion.nav>
           ) : null}
