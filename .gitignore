@@ -9,3 +9,4 @@ out
 SKILL.MD
 *.tsbuildinfo
 .DS_Store
+.wrangler
