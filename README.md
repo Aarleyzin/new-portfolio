@@ -73,10 +73,11 @@ Almost everything on the page is data-driven from a single file:
 
 ## Deployment
 
-Deployed on [Vercel](https://vercel.com/), aliased to `aarleyzin.dev`.
+Hosted on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as a static site at `aarleyzin.dev`. Settings live in `wrangler.toml`.
 
 ```bash
-vercel --prod
+npm run build            # writes the site to out/
+npx wrangler@4 deploy    # publishes it
 ```
 
 ## Author

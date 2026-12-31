@@ -1,6 +1,10 @@
 name = "aarleyzin-dev"
 compatibility_date = "2026-06-01"
 workers_dev = true
+routes = [
+  { pattern = "aarleyzin.dev", custom_domain = true },
+  { pattern = "www.aarleyzin.dev", custom_domain = true }
+]
 
 [assets]
 directory = "./out"
