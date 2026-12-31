@@ -61,14 +61,14 @@ export const content = {
         name: 'Cria Stores',
         subtitle: 'Digital Product Stores with Pix Checkout · Live',
         description:
-          'Two storefronts running on one serverless backend: Rota de Cria, with animated GTA VI routes that follow the streets of the map, and Skills de Cria, a pack of AI prompts in Portuguese with working examples.',
+          'Two storefronts running on one serverless backend: Rota de Cria, with animated GTA VI routes that follow the streets of the map, and Skills, a pack of AI prompts in Portuguese with working examples.',
         impact:
           'The buyer pays with Pix on the page. The server verifies the payment, sends the access link by email and unlocks the product in the browser. A refund revokes the access automatically.',
         tech: ['JavaScript', 'Node.js', 'Cloudflare Workers', 'Mercado Pago API', 'Resend', 'MapLibre GL'],
         features: ['Pix checkout', 'Signed webhooks', 'Email delivery', 'Protected content', 'Refund handling', 'Rate limiting'],
         links: [
           { label: 'Rota de Cria', href: 'https://rota.mapadecria.com.br' },
-          { label: 'Skills de Cria', href: 'https://skills.mapadecria.com.br' },
+          { label: 'Skills', href: 'https://skills.aarleyzin.dev' },
         ],
         image: '/projects/cria-stores.webp',
         imageAlt: 'Rota de Cria store page with an animated route on the map',
